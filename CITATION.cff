@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, code, or methodology, please cite both the repository and the engineering article below."
+title: "The Dead Letter Queue That Stayed Empty: One Poison Message in RabbitMQ, Kafka and NATS — Reproducible Benchmark (dlq-benchmark)"
+type: software
+authors:
+  - family-names: Aleinikov
+    given-names: Aleksei
+    website: "https://www.alekseialeinikov.com"
+repository-code: "https://github.com/LF3551/dlq-benchmark"
+url: "https://www.alekseialeinikov.com/en/blog/topics/architecture/dead-letter-queue-rabbitmq-kafka-nats-tested"
+license: MIT
+date-released: "2026-12-26"
+preferred-citation:
+  type: article
+  title: "The Dead Letter Queue That Stayed Empty: One Poison Message in RabbitMQ, Kafka and NATS"
+  authors:
+    - family-names: Aleinikov
+      given-names: Aleksei
+      website: "https://www.alekseialeinikov.com"
+  journal: "Aleksei Aleinikov Engineering Journal"
+  year: 2026
+  month: 12
+  url: "https://www.alekseialeinikov.com/en/blog/topics/architecture/dead-letter-queue-rabbitmq-kafka-nats-tested"
